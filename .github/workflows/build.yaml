@@ -13,7 +13,7 @@ jobs:
 
     steps:
       - name: Build and publish container
-        uses: spritely/build/container@19fca619e2d6aa790a1231b873140ed6af44e12f # v0.27.50
+        uses: spritely/build/container@e3fb933358df30216d2bba96cf2b25d4d13eaaa6 # v0.27.55
         with:
           registryUsername: ${{ secrets.DOCKER_HUB_USERNAME }}
           registryPassword: ${{ secrets.DOCKER_HUB_TOKEN }}
